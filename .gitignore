@@ -1,0 +1,36 @@
+# Compiled binary
+halshell
+
+# Object files
+*.o
+
+# Debug files
+*.out
+*.dSYM/
+
+# Valgrind output
+vgcore.*
+core
+
+# Editor files — VS Code
+.vscode/
+
+# Editor files — CLion / JetBrains
+.idea/
+cmake-build-debug/
+cmake-build-release/
+
+# Editor files — Vim
+*.swp
+*.swo
+
+# Editor files — Emacs
+*~
+\#*\#
+
+# macOS junk
+.DS_Store
+
+# Build artifacts
+*.a
+*.so
